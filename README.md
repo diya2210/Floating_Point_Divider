@@ -4,10 +4,12 @@ We made a floating point divider based on minimum relative error distance approa
 
 ## Novel Low-Power Floating-Point Divider with Linear Approximation and Minimum Mean Relative Error
 
-* **Course / Project:** VLSI Design
-* **Design Architecture:** Low-Power Floating-Point Divider using Piecewise Linear Approximation, Truncated Mantissas, Exponent Normalization, and Optimized Coefficients
-* **Tool Environment:** Cadence Virtuoso and Spectre Simulation Environment
-* **Reference:** S. Swetha, T. Narasimha, V. Ramkumar, and S. E. Ahmed, "Novel Low-Power Floating-Point Divider with Linear Approximation and Minimum Mean Relative Error," IEEE Transactions, 2026.
+- **Authors:** Diya Tahliyani, Ram Soni
+- **Institution:** Indian Institute of Technology Gandhinagar (IITGN)
+- **Course / Project:** VLSI Design
+- **Design Architecture:** Low-Power Floating-Point Divider using Piecewise Linear Approximation, Truncated Mantissas, Exponent Normalization, and Optimized Coefficients
+- **Tool Environment:** Cadence Virtuoso and Spectre Simulation Environment
+- **Reference:** S. Swetha, T. Narasimha, V. Ramkumar, and S. E. Ahmed, "Novel Low-Power Floating-Point Divider with Linear Approximation and Minimum Mean Relative Error," IEEE Transactions, 2026.
 
 ---
 
@@ -17,10 +19,10 @@ High-performance arithmetic units in deep neural networks and digital signal pro
 
 Project objectives include:
 
-* Designing and implementing the architecture in Cadence Virtuoso across both configurations.
-* Constructing hierarchical sub-circuits for mantissa calculation, normalization, exponents, and complete cores.
-* Configuring transient pulse stimuli from 1 ns to 64 ns.
-* Evaluating relative and absolute errors across 74 total test cases.
+- Designing and implementing the architecture in Cadence Virtuoso across both configurations.
+- Constructing hierarchical sub-circuits for mantissa calculation, normalization, exponents, and complete cores.
+- Configuring transient pulse stimuli from 1 ns to 64 ns.
+- Evaluating relative and absolute errors across 74 total test cases.
 
 ---
 
@@ -30,36 +32,36 @@ All hierarchical schematics, layout views, and testbenches were designed in Cade
 
 ### Top-Level FPDME Systems
 
-* **FPDME:** Top-level $N=4$ floating-point divider schematic
-* **FPDMEInt_TB_diya:** Top-level $N=4$ floating-point divider testbench
-* **FPDME_N8:** Top-level $N=8$ floating-point divider schematic
-* **FPDME_TB_diya_N8:** Top-level $N=8$ floating-point divider testbench
-* **FPDME_TB_diya_N8_cust:** Top-level $N=8$ floating-point divider testbench for customized test cases
+- **FPDME:** Top-level $N=4$ floating-point divider schematic
+- **FPDMEInt_TB_diya:** Top-level $N=4$ floating-point divider testbench
+- **FPDME_N8:** Top-level $N=8$ floating-point divider schematic
+- **FPDME_TB_diya_N8:** Top-level $N=8$ floating-point divider testbench
+- **FPDME_TB_diya_N8_cust:** Top-level $N=8$ floating-point divider testbench for customized test cases
 
 ### $N = 4$ Sub-Circuit Blocks (32 Test Cases across 4 Sub-Circuits)
 
-* **MantissaCal:** Mantissa calculation block for $N=4$
-* **MantissaCal_TB_diya:** Mantissa calculation testbench block for $N=4$
-* **Mantissa_Norm:** Mantissa normalization block for $N=4$
-* **Mantissa_Norm_TB_diya:** Mantissa normalization testbench block for $N=4$
-* **Exponent:** Exponent block for $N=4$
-* **FPDME_TB_diya:** Exponent testbench block for $N=4$
+- **MantissaCal:** Mantissa calculation block for $N=4$
+- **MantissaCal_TB_diya:** Mantissa calculation testbench block for $N=4$
+- **Mantissa_Norm:** Mantissa normalization block for $N=4$
+- **Mantissa_Norm_TB_diya:** Mantissa normalization testbench block for $N=4$
+- **Exponent:** Exponent block for $N=4$
+- **FPDME_TB_diya:** Exponent testbench block for $N=4$
 
 ### $N = 8$ Sub-Circuit Blocks (32 Test Cases across 4 Sub-Circuits)
 
-* **MantissaCal_N8:** Mantissa calculation block for $N=8$
-* **Mantissa_Cal_TB_diya:** Mantissa calculation testbench block for $N=8$
-* **Mantissa_Norm_N8:** Mantissa normalization block for $N=8$
-* **Mantissa_Norm_TB_diyaN8:** Mantissa normalization testbench block for $N=8$
-* **Exponent_N8:** Exponent block for $N=8$
-* **Exponent_TB_diya_N8:** Exponent testbench block for $N=8$
+- **MantissaCal_N8:** Mantissa calculation block for $N=8$
+- **Mantissa_Cal_TB_diya:** Mantissa calculation testbench block for $N=8$
+- **Mantissa_Norm_N8:** Mantissa normalization block for $N=8$
+- **Mantissa_Norm_TB_diyaN8:** Mantissa normalization testbench block for $N=8$
+- **Exponent_N8:** Exponent block for $N=8$
+- **Exponent_TB_diya_N8:** Exponent testbench block for $N=8$
 
 ### Cint and Bint Blocks
 
-* **Cint_Block:** `Cint` block
-* **Cint_Block_TB:** `Cint` block testbench
-* **Bint_Block:** `Bint` block
-* **Bint_Block_TB:** `Bint` block testbench
+- **Cint_Block:** `Cint` block
+- **Cint_Block_TB:** `Cint` block testbench
+- **Bint_Block:** `Bint` block
+- **Bint_Block_TB:** `Bint` block testbench
 
 ---
 
